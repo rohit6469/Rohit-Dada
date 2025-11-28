@@ -1,0 +1,10 @@
+
+
+public class nico
+{
+    public static void main (String[]args){
+    System.out.println("My name is ");
+    System.out.println("Rohit Ghimire");
+    }
+    
+}
